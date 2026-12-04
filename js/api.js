@@ -1,8 +1,7 @@
 (() => {
   const API_URL = 'https://api.sme-mc.us?' + Date.now(); // prevent caching
   const IGNORED_USERS = new Set([
-    // ur not admin lol
-    'rain',
+    // 'rain', 
     'rainwav'
   ].map((name) => name.toLowerCase()));
 
